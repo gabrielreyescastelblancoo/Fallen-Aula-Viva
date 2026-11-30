@@ -22,4 +22,4 @@ The Dashboard/API contract has a separate Node test suite. From the repository r
 
 ## Recorded host result
 
-`../04_Testing/host_test_evidence_session_10.txt` is a saved Session 10 run, not the 2026-11-29 rerun. Current test results and the active PlatformIO build status are in `../FINAL_DIGITAL_HANDOFF.md`. Host checks use an Arduino mock and do not compile for ESP32 or test sensor communication, wiring, logic levels, power, the OLED, or measurement accuracy. Cadence cases use generated timestamps, not physical sensor measurements. No physical hardware was tested.
+The Session 10 host evidence and later build logs are not included in this public repository. Run the commands above for current results. Host checks use an Arduino mock and do not compile for ESP32 or test sensor communication, wiring, logic levels, power, the OLED, or measurement accuracy. Cadence cases use generated timestamps, not physical sensor measurements. No physical hardware was tested.

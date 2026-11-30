@@ -14,7 +14,7 @@ The repository contains two independent firmware implementations. `AulaViva/Firm
 
 Wi-Fi credentials are read from the local `WifiSecrets.h` file when present. If credentials are absent, Wi-Fi reconnect attempts remain disabled. The example file is `Firmware/include/WifiSecrets.h.example`; keep real credentials out of versioned files.
 
-The active PlatformIO build has not completed: Windows error 623 prevents the pinned Xtensa compiler from launching. No compile, link, RAM, or Flash result is available. See the [digital handoff](../FINAL_DIGITAL_HANDOFF.md).
+Recorded PlatformIO attempts have not reached compilation because Windows could not launch the pinned Xtensa toolchain. No compile, link, RAM, or Flash result is available. Build logs are not included in this public repository.
 
 ## Legacy Arduino sketch and host-tested modules
 
@@ -22,4 +22,4 @@ The legacy sketch in `AulaViva/` defaults to `SIMULATED_DATA = true`. `SensorMan
 
 The sketch stores up to 60 combined snapshots in RAM. `Reading` values keep validity, source, elapsed-time timestamps, and optional epoch time. The optional logger does not write persistent files. `MeasurementStatistics` reports source-separated summaries and descriptive trends. `AlertManager` applies project threshold settings and freshness rules. `AnomalyDetector` screens same-source readings with a rolling median/MAD baseline and PM2.5 first differences. It reports isolated and sustained statistical deviations separately from threshold alerts; it does not classify health or safety risk. `Pms5003FrameParser` validates complete 32-byte frames and extracts the Data2 standard PM2.5 field.
 
-The host suite compiles these legacy modules with an Arduino mock using C++11. It does not compile the PlatformIO firmware or validate sensors, wiring, display hardware, power, or measurement accuracy. See `tests/README.md` and `04_Testing/host_test_evidence_session_10.txt`.
+The host suite compiles these legacy modules with an Arduino mock using C++11. It does not compile the PlatformIO firmware or validate sensors, wiring, display hardware, power, or measurement accuracy. See `tests/README.md` for the commands and scope.

@@ -82,12 +82,8 @@ These tests cover parts of the software, not the physical sensors or the complet
 
 ## Project folders
 
-- `01_Research` — Research about the components and power.
-- `02_Design` — Project plans and system design.
 - `03_Software` — Firmware and dashboard.
-- `04_Hardware` — PCB and hardware files.
-- `04_Testing` — Test procedures and results.
-- `documentation` — Notes and development records.
+- `04_Hardware` — KiCad designs, models, and manufacturing files.
 - `tests` — Software tests.
 <img width="820" height="668" alt="Captura de pantalla 2026-11-30 000109" src="https://github.com/user-attachments/assets/2b6777ee-d9c5-4d19-984e-5a27071bc67d" />
 <img width="814" height="653" alt="Captura de pantalla 2026-11-30 000154" src="https://github.com/user-attachments/assets/39705371-57b3-441a-b639-cfe8dafb43af" />

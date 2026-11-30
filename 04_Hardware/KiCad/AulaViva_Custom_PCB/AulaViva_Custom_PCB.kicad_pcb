@@ -89,7 +89,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../../04_Testing/")
+			(outputdirectory "../AulaViva_Custom_PCB_WORKING/Manufacturing_Output/")
 		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"

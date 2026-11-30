@@ -12,7 +12,7 @@ pio run -e esp32dev -d .\03_Software\AulaViva\Firmware
 
 The source includes SCD41 and BME280 acquisition, PMS5003 UART parsing, environmental status and alerts, a display manager, an HTTP API, and BLE notifications. I2C is configured on GPIO 21/22; PMS5003 UART uses GPIO 17/16. These assignments and driver paths have not been tested on physical hardware.
 
-The last recorded build stopped before compilation when Windows returned error 623 while launching the pinned Xtensa compiler. See [the digital handoff](../FINAL_DIGITAL_HANDOFF.md) and `../04_Testing/Final_Validation_2026-11-24_185759/` for the build log and diagnosis.
+Recorded PlatformIO attempts have not reached compilation because Windows could not launch the pinned Xtensa toolchain. No firmware image, RAM, or Flash result is available. Build logs are not included in this public repository.
 
 Wi-Fi is optional. To enable it, copy `AulaViva/Firmware/include/WifiSecrets.h.example` to `AulaViva/Firmware/include/WifiSecrets.h` and set credentials locally. The real file is excluded by `.gitignore`. Without it, the firmware disables Wi-Fi reconnection and logs that credentials are missing.
 
@@ -28,4 +28,4 @@ node --test tests\dashboard_api.test.cjs
 node --check .\03_Software\AulaViva\Dashboard\script.js
 ```
 
-The recorded results and their limits are listed in `../FINAL_DIGITAL_HANDOFF.md`. No physical hardware validation has been performed.
+No physical hardware validation has been performed. Run the commands above to check the current software state.
