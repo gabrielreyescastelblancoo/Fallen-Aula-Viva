@@ -11,5 +11,3 @@ The [retained manufacturing archive](AulaViva_Custom_PCB_WORKING/Manufacturing_O
 ## Initial PCB study
 
 `AulaViva_Custom_PCB/` contains the first schematic and placement study. Its 2026-11-12 validation results are historical and do not describe the working project. The study's design notes and original ERC/DRC findings remain available in `design_validation.md`, `design_decisions.md`, and `unresolved_requirements.md`.
-
-Do not run `generate_provisional_project.py` in either project folder as a way to update the current design; it regenerates and overwrites its folder's native CAD files from an early provisional design. The editable working files are the `.kicad_sch` and `.kicad_pcb` in the working-project folder.
