@@ -1,0 +1,7 @@
+﻿Reference,Description,Manufacturer,MPN,Footprint,Qty,Supplier,SupplierReference,Notes
+J1,"1x08 male header, 2.54 mm vertical; remote cable interface identical to motherboard J2",Samtec,HTSW-108-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical,1,DigiKey,SAM9531-ND,"Use 8-way female-to-female 2.54 mm cable Adafruit 4939, 200 mm, for motherboard J2 to adapter J1."
+J2,"1x08 male header, 1.25 mm right-angle SMT; replaceable PMS5003 cable interface",Molex,53261-0871,Connector_Molex:Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal,1,Molex,https://www.molex.com/en-us/products/part-detail/0532610871,Plantower manual specifies signal pinout but does not identify cable connector series; confirm supplied cable physically before mating; replace footprint if required.
+CABLE1,"8-position female-to-female cable, 2.54 mm pitch, 200 mm",Adafruit Industries,4939,"Cable, 8-way socket-to-socket, 2.54 mm",1,DigiKey,1528-4939-ND,Replaceable remote cable between motherboard male J2 and adapter male J1; pin map assumes straight-through positions 1:1.
+PCB1,"Two-layer adapter PCB, 32 x 28 x 1.0 mm",Custom,AulaViva-PMS5003-Adapter-A2,"32 x 28 mm, 1.0 mm thick",1,Fabricator TBD,,Molex 53261 footprint drawing recommends 1.0 mm PCB thickness.
+"H1,H2","M2.2 clearance mounting holes, NPTH",Fabrication feature,N/A,2.2 mm NPTH,2,N/A,,"Board features, not purchased components."
+"TP1,TP2","5V and GND probe pads, 1.5 mm",Fabrication feature,N/A,TestPoint:TestPoint_Pad_D1.5mm,2,N/A,,"Bare copper probe pads, not purchased components."

@@ -1,0 +1,18 @@
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\cc1.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\cc1plus.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\collect2.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\lto-wrapper.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\lto1.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\libexec\gcc\xtensa-esp32-elf\8.4.0\install-tools\fixincl.exe START_FAILED: This command cannot be run due to the error: {Reasignación no válida del archivo DLL del sistema}
+El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
+La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.

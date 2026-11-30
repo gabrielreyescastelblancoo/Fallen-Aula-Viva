@@ -1,0 +1,74 @@
+[
+  {
+    "description": "Extremo de línea sin conectar: Hilo horizontal, longitud 11.43 mm",
+    "items": [
+      {
+        "description": "Hilo horizontal, longitud 11.43 mm",
+        "uuid": "c3fb7428-503e-4fb5-8f30-f777b793a054",
+        "x": 212.09,
+        "y": 101.6
+      }
+    ],
+    "severity": "warning",
+    "sheet": "/",
+    "x": 212.09,
+    "y": 101.6
+  },
+  {
+    "description": "A pin with a \"no connection\" flag is connected: Symbol R9 Pin 2 [Passive, Line]",
+    "items": [
+      {
+        "description": "Symbol R9 Pin 2 [Passive, Line]",
+        "uuid": "007aed8c-06a1-4e13-b87e-f17ed005cd22",
+        "x": 224.79,
+        "y": 57.15
+      },
+      {
+        "description": "Sin conectar",
+        "uuid": "732ba9a1-5302-4583-9075-ea8a0f0d37a4",
+        "x": 212.09,
+        "y": 106.68
+      }
+    ],
+    "severity": "warning",
+    "sheet": "/",
+    "x": 224.79,
+    "y": 57.15
+  },
+  {
+    "description": "Label connected to only one pin: Etiqueta 'LED_R_N'",
+    "items": [
+      {
+        "description": "Etiqueta 'LED_R_N'",
+        "uuid": "79cdfdbf-9df1-4c51-a05b-5aa9bb5a5511",
+        "x": 238.76,
+        "y": 17.78
+      }
+    ],
+    "severity": "warning",
+    "sheet": "/",
+    "x": 238.76,
+    "y": 17.78
+  },
+  {
+    "description": "Tanto BOOT_N como LED_B_N están conectados a los mismos elementos; se utilizará BOOT_N en el listado de redes: Etiqueta 'BOOT_N'",
+    "items": [
+      {
+        "description": "Etiqueta 'BOOT_N'",
+        "uuid": "1fca2a90-e6c7-4ffc-a46b-5a6ea3f27bde",
+        "x": 252.73,
+        "y": 80.01
+      },
+      {
+        "description": "Etiqueta 'LED_B_N'",
+        "uuid": "10a3f0a1-3c7a-46ca-a226-801217382930",
+        "x": 252.73,
+        "y": 49.53
+      }
+    ],
+    "severity": "warning",
+    "sheet": "/",
+    "x": 252.73,
+    "y": 80.01
+  }
+]

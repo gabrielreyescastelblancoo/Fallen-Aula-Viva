@@ -1,0 +1,52 @@
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-g++.exe
+  bytes=973824 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT ADVAPI32.dll => C:\WINDOWS\System32\ADVAPI32.dll
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-gcc.exe
+  bytes=970240 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT ADVAPI32.dll => C:\WINDOWS\System32\ADVAPI32.dll
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-size.exe
+  bytes=938496 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-ld.exe
+  bytes=1446912 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-as.exe
+  bytes=1295872 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-ar.exe
+  bytes=963072 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-objdump.exe
+  bytes=1354752 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-objcopy.exe
+  bytes=1065984 machine=0x8664 PE=PE32+ imagebase=0x400000 characteristics=0x022F dllchars=0x0160 reloc=False
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\libstdc++-6.dll
+  bytes=15833256 machine=0x8664 PE=PE32+ imagebase=0x6FC40000 characteristics=0x2026 dllchars=0x0160 reloc=True
+  IMPORT libgcc_s_seh-1.dll => %USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\libgcc_s_seh-1.dll
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll
+  IMPORT USER32.dll => C:\WINDOWS\System32\USER32.dll
+%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\libgcc_s_seh-1.dll
+  bytes=1171881 machine=0x8664 PE=PE32+ imagebase=0x61440000 characteristics=0x2026 dllchars=0x0160 reloc=True
+  IMPORT KERNEL32.dll => C:\WINDOWS\System32\KERNEL32.dll
+  IMPORT msvcrt.dll => C:\WINDOWS\System32\msvcrt.dll

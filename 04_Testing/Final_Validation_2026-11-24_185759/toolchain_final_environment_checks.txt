@@ -1,0 +1,125 @@
+=== package metadata ===
+{"type": "tool", "name": "toolchain-xtensa-esp32", "version": "8.4.0+2021r2-patch5", "spec": {"owner": "espressif", "id": 12549, "name": "toolchain-xtensa-esp32", "requirements": null, "uri": null}}
+{"type": "tool", "name": "toolchain-xtensa-esp32", "version": "12.2.0+20230208", "spec": {"owner": "espressif", "id": 12549, "name": "toolchain-xtensa-esp32", "requirements": null, "uri": null}}
+=== cached package archives ===
+
+=== process mitigation ===
+
+ProcessName                      : System
+Source                           : System Defaults
+Id                               : 0
+
+DEP:
+    Enable                             : NOTSET
+    EmulateAtlThunks                   : NOTSET
+    Override DEP                       : False
+
+ASLR:
+    BottomUp                           : NOTSET
+    Override BottomUp                  : False
+    ForceRelocateImages                : NOTSET
+    RequireInfo                        : NOTSET
+    Override ForceRelocate             : False
+    HighEntropy                        : NOTSET
+    Override High Entropy              : False
+
+StrictHandle:
+    Enable                             : NOTSET
+    Override StrictHandle              : False
+
+System Call:
+    DisableWin32kSystemCalls           : NOTSET
+    Audit                              : NOTSET
+    Override SystemCall                : False
+    DisableFsctlSystemCalls            : NOTSET
+    AuditFsctlSystemCalls              : NOTSET
+    Override FsctlSystemCall           : False
+
+ExtensionPoint:
+    DisableExtensionPoints             : NOTSET
+    Override ExtensionPoint            : False
+
+DynamicCode:
+    BlockDynamicCode                   : NOTSET
+    AllowThreadsToOptOut               : NOTSET
+    Audit                              : NOTSET
+    Override DynamicCode               : False
+
+CFG:
+    Enable                             : NOTSET
+    SuppressExports                    : NOTSET
+    Override CFG                       : False
+    StrictControlFlowGuard             : NOTSET
+    Override StrictCFG                 : False
+
+BinarySignature:
+    MicrosoftSignedOnly                : NOTSET
+    AllowStoreSignedBinaries           : NOTSET
+    EnforceModuleDependencySigning     : NOTSET
+    AuditMicrosoftSignedOnly           : NOTSET
+    AuditStoreSigned                   : NOTSET
+    AuditEnforceModuleDependencySigning: NOTSET
+    Override MicrosoftSignedOnly       : False
+    Override DependencySigning         : False
+
+FontDisable:
+    DisableNonSystemFonts              : NOTSET
+    Audit                              : NOTSET
+    Override FontDisable               : False
+
+ImageLoad:
+    BlockRemoteImageLoads              : NOTSET
+    AuditRemoteImageLoads              : NOTSET
+    Override BlockRemoteImages         : False
+    BlockLowLabelImageLoads            : NOTSET
+    AuditLowLabelImageLoads            : NOTSET
+    Override BlockLowLabel             : False
+    PreferSystem32                     : NOTSET
+    AuditPreferSystem32                : NOTSET
+    Override PreferSystem32            : False
+
+Payload:
+    EnableExportAddressFilter          : NOTSET
+    AuditEnableExportAddressFilter     : NOTSET
+    Override ExportAddressFilter       : False
+    EnableExportAddressFilterPlus      : NOTSET
+    AuditEnableExportAddressFilterPlus : NOTSET
+    Override ExportAddressFilterPlus   : False
+    EAFModules                         : {}
+    EnableImportAddressFilter          : NOTSET
+    AuditEnableImportAddressFilter     : NOTSET
+    Override ImportAddressFilter       : False
+    EnableRopStackPivot                : NOTSET
+    AuditEnableRopStackPivot           : NOTSET
+    Override EnableRopStackPivot       : False
+    EnableRopCallerCheck               : NOTSET
+    AuditEnableRopCallerCheck          : NOTSET
+    Override EnableRopCallerCheck      : False
+    EnableRopSimExec                   : NOTSET
+    AuditEnableRopSimExec              : NOTSET
+    Override EnableRopSimExec          : False
+
+SEHOP:
+    Enable                             : NOTSET
+    TelemetryOnly                      : NOTSET
+    Audit                              : NOTSET
+    Override SEHOP                     : False
+
+Heap:
+    TerminateOnError                   : NOTSET
+    Override HEAP                      : False
+
+Child Process:
+    DisallowChildProcessCreation       : NOTSET
+    Audit                              : NOTSET
+    Override ChildProcess              : False
+
+User Shadow Stack:
+    UserShadowStack                    : NOTSET
+    UserShadowStackStrictMode          : NOTSET
+    AuditUserShadowStack               : NOTSET
+    Override UserShadowStack           : False
+
+
+
+=== process check ===

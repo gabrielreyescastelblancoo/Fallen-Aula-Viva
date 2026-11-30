@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#922B36">
+  <title>AulaViva — Environmental Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-meta">
+      <div><span>Room monitor</span><strong>AV-001 / 2B</strong></div>
+      <div><span>Data mode</span><strong id="connectionStatus">SIMULATION / NO LINK</strong></div>
+    </div>
+  </header>
+
+  <nav class="project-nav" aria-label="Primary navigation">
+    <div class="sidebar-brand">
+      <strong>AULAVIVA</strong>
+      <span>Environmental monitoring</span>
+    </div>
+    <button class="nav-link active" data-view="overview">Overview</button>
+    <button class="nav-link" data-view="environment">Environment</button>
+    <button class="nav-link" data-view="sensors">Sensors</button>
+    <button class="nav-link" data-view="alerts">Alerts <b id="alertCount">0</b></button>
+    <button class="nav-link" data-view="history">Data history</button>
+    <button class="nav-link" id="settingsButton">Settings</button>
+    <div class="sidebar-foot">
+      <strong>AULAVIVA SYSTEM</strong>
+      <span>Version 0.1</span>
+      <span>Simulation mode</span>
+    </div>
+  </nav>
+
+  <main class="page">
+    <section class="view active" id="overview">
+      <header class="page-heading">
+        <div>
+          <p>MONITORING RECORD / CLASSROOM 2B</p>
+          <h1>Environmental Overview</h1>
+        </div>
+        <dl class="record-meta">
+          <div><dt>Record date</dt><dd id="date">—</dd></div>
+          <div><dt>Last update</dt><dd id="clock">—</dd></div>
+          <div><dt>System status</dt><dd id="systemStatus">Simulation active</dd></div>
+        </dl>
+      </header>
+
+      <section class="measurements" aria-label="Environmental measurements">
+        <article class="measurement">
+          <p>Temperature</p>
+          <div><strong id="temperature">24.5</strong><span>°C</span></div>
+          <small id="temperatureSource">Simulation reading</small>
+        </article>
+        <article class="measurement">
+          <p>Humidity</p>
+          <div><strong id="humidity">58</strong><span>%</span></div>
+          <small id="humiditySource">Simulation reading</small>
+        </article>
+        <article class="measurement unavailable">
+          <p>Air quality</p>
+          <div><strong id="airQuality">—</strong><span>ppm</span></div>
+          <small id="airSource">Waiting for sensor data</small>
+        </article>
+      </section>
+
+      <div class="content-columns">
+        <section class="history-section">
+          <div class="section-heading">
+            <div>
+              <p>RECENT OBSERVATIONS</p>
+              <h2>Environmental history</h2>
+            </div>
+            <div class="range-controls" id="rangeSelector" aria-label="Time range">
+              <button class="active" data-range="1">1 hour</button>
+              <button data-range="6">6 hours</button>
+              <button data-range="24">24 hours</button>
+            </div>
+          </div>
+          <figure class="chart-figure">
+            <canvas id="environmentChart" aria-label="Environmental measurements over time"></canvas>
+            <div class="chart-tooltip" id="chartTooltip"></div>
+            <figcaption>
+              <span id="chartStart">Previous 60 minutes</span>
+              <span id="chartUnit">Temperature / °C</span>
+              <span>Latest reading</span>
+            </figcaption>
+          </figure>
+        </section>
+
+        <aside class="reading-column">
+          <section class="condition-block">
+            <p class="block-label">Current conditions</p>
+            <dl>
+              <div><dt>Temperature</dt><dd id="sideTemperature">24.5 °C</dd></div>
+              <div><dt>Humidity</dt><dd id="sideHumidity">58%</dd></div>
+              <div><dt>Air quality</dt><dd id="sideAir">Unavailable</dd></div>
+
+              <div><dt>Pressure</dt><dd id="sidePressure">Unavailable</dd></div>
+              <div><dt>PM1.0</dt><dd id="sidePm1">Unavailable</dd></div>
+              <div><dt>PM2.5</dt><dd id="sidePm25">Unavailable</dd></div>
+              <div><dt>PM10</dt><dd id="sidePm10">Unavailable</dd></div>
+            </dl>
+          </section>
+          <section class="notice-block">
+            <p class="block-label">System note</p>
+            <p>Live sensor status is reported by the ESP32. Physical sensor operation has not yet been verified.</p>
+          </section>
+        </aside>
+      </div>
+
+      <section class="sensor-section">
+        <div class="section-heading compact-heading">
+          <div>
+            <p>HARDWARE REGISTER</p>
+            <h2>Sensor availability</h2>
+          </div>
+        </div>
+        <table class="sensor-table">
+          <thead>
+            <tr><th>Sensor</th><th>Function</th><th>Implementation state</th><th>Data</th><th>Last update</th></tr>
+          </thead>
+          <tbody>
+  <tr>
+    <td>SCD41</td><td>CO₂, temperature and humidity</td>
+    <td id="scd41Status">Awaiting ESP32</td>
+    <td id="scd41Data">No data</td><td id="scd41Updated">—</td>
+  </tr>
+  <tr>
+    <td>BME280</td><td>Temperature, humidity and pressure</td>
+    <td id="bme280Status">Awaiting ESP32</td>
+    <td id="bme280Data">No data</td><td id="bme280Updated">—</td>
+  </tr>
+  <tr>
+    <td>PMS5003</td><td>PM1.0, PM2.5 and PM10</td>
+    <td id="pms5003Status">Awaiting ESP32</td>
+    <td id="pms5003Data">No data</td><td id="pms5003Updated">—</td>
+  </tr>
+</tbody>
+        </table>
+      </section>
+
+      <section class="alerts-section">
+        <div class="section-heading compact-heading">
+          <div><p>NOTIFICATION LOG</p><h2>Environmental alerts</h2></div>
+          <button class="text-action" data-open-alerts>View alert log</button>
+        </div>
+        <div class="alert-list" id="alertList">
+          <article>
+            <time>Current</time>
+            <span class="marker normal"></span>
+            <div><h3>Simulation active</h3><p>Displayed readings are examples, not sensor measurements.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="system-notes">
+        <p>SYSTEM INFORMATION</p>
+        <div>
+          <dl>
+            <div><dt>Current data source</dt><dd>Simulation</dd></div>
+            <div><dt>Last update</dt><dd id="lastUpdate">—</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Sensors reporting data</dt><dd id="sensorReportingCount">0</dd></div>
+            <div><dt>Sensors in design</dt><dd>3</dd></div>
+          </dl>
+        </div>
+      </section>
+    </section>
+
+    <section class="view standalone" id="environmentView">
+      <header class="page-heading"><div><p>ROOM CHANNELS</p><h1>Environment</h1></div></header>
+      <div class="channel-list">
+        <article><p>Temperature</p><strong id="environmentTemp">24.5 °C</strong><small id="temperatureMode">Simulated</small></article>
+        <article><p>Humidity</p><strong id="environmentHumidity">58%</strong><small id="humidityMode">Simulated</small></article>
+        <article><p>Air quality</p><strong>Unavailable</strong><small>Awaiting sensor data</small></article>
+        <article><p>Pressure</p><strong id="environmentPressure">Unavailable</strong><small id="pressureSource">Awaiting sensor data</small></article>
+        <article><p>PM1.0</p><strong id="environmentPm1">Unavailable</strong><small id="pm1Source">Awaiting sensor data</small></article>
+        <article><p>PM2.5</p><strong id="environmentPm25">Unavailable</strong><small id="pm25Source">Awaiting sensor data</small></article>
+        <article><p>PM10</p><strong id="environmentPm10">Unavailable</strong><small id="pm10Source">Awaiting sensor data</small></article>
+      </div>
+    </section>
+
+    <section class="view standalone" id="sensorsView">
+      <header class="page-heading"><div><p>IMPLEMENTATION RECORD</p><h1>Sensors</h1></div></header>
+      <table class="sensor-table">
+        <thead><tr><th>Sensor</th><th>Function</th><th>Implementation state</th><th>Data</th></tr></thead>
+        <tbody>
+  <tr><td>SCD41</td><td>CO₂, temperature and humidity</td><td id="sensorScd41Status">Awaiting ESP32</td><td id="sensorScd41Data">No data</td></tr>
+  <tr><td>BME280</td><td>Temperature, humidity and pressure</td><td id="sensorBme280Status">Awaiting ESP32</td><td id="sensorBme280Data">No data</td></tr>
+  <tr><td>PMS5003</td><td>PM1.0, PM2.5 and PM10</td><td id="sensorPms5003Status">Awaiting ESP32</td><td id="sensorPms5003Data">No data</td></tr>
+</tbody>
+      </table>
+    </section>
+
+    <section class="view standalone" id="alertsView">
+      <header class="page-heading"><div><p>NOTIFICATION RECORD</p><h1>Alerts</h1></div></header>
+      <div class="alert-list" id="standaloneAlerts"></div>
+    </section>
+
+    <section class="view standalone" id="historyView">
+      <header class="page-heading"><div><p>SESSION RECORD</p><h1>Data history</h1></div></header>
+      <div class="history-note">
+        <p>No persistent history is available.</p>
+        <p>The chart retains recent measurements in browser memory for this session only.</p>
+      </div>
+      <figure class="chart-figure history-chart"><canvas id="historyChart"></canvas></figure>
+    </section>
+
+    <footer class="footer">
+      <span>AulaViva — Environmental Research Project</span>
+      <span>Version 0.1 &nbsp; | &nbsp; Data mode: Simulation</span>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-head"><h2 id="settingsTitle">Settings</h2><button id="closeSettings">Close</button></div>
+      <label class="setting-row"><span><strong>Automatic updates</strong><small>Refresh dashboard readings every five seconds</small></span><input type="checkbox" id="autoUpdate" checked></label>
+      <label class="setting-row"><span><strong>Reduce motion</strong><small>Minimize interface movement</small></span><input type="checkbox" id="reduceMotion"></label>
+      <label class="setting-row"><span><strong>ESP32 address</strong><small>Example: http://192.168.1.50</small></span><input type="url" id="esp32Address" placeholder="http://192.168.1.50"></label>
+      <button class="save-button" id="saveSettings">Save settings</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

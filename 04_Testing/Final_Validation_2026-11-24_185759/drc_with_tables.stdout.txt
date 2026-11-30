@@ -1,0 +1,4 @@
+Se encontraron 0 violaciones
+Se encontró 0 objetos no conectados
+Se encontraron 0 problemas de paridad esquemática
+Informe DRC guardado en %PROJECT_ROOT%/04_Testing/Final_Validation_2026-11-24_185759/kicad_reports/main_drc_with_tables.json

@@ -1,0 +1,18 @@
+AULAVIVA XTENSA TOOLCHAIN DIAGNOSTIC
+Date: 2026-11-24
+Project platform: espressif32@6.12.0 (installed at %USERPROFILE%\.platformio\platforms\espressif32@6.12.0).
+Pinned tool package: toolchain-xtensa-esp32 8.4.0+2021r2-patch5 at %USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5.
+.piopm metadata matches the pinned package version; package archive was not found in PlatformIO download cache, so binary integrity against the original archive cannot be confirmed.
+PlatformIO Core 6.2.0; Python 3.13.5. Resolved pio executable:
+%USERPROFILE%\AppData\Local\Programs\Python\Python313\Scripts\pio.exe
+Resolved Python executable:
+%USERPROFILE%\AppData\Local\Programs\Python\Python313\python.exe
+Also-installed toolchain: 12.2.0+20230208 at %USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32; this is not selected by the project.
+Launch result: Windows CreateProcess error 623 (ERROR_ILLEGAL_DLL_RELOCATION), reproducible for gcc, g++, ld, as, ar, size, objdump, objcopy, and GCC helper executables cc1, cc1plus, collect2, lto-wrapper, lto1, fixincl. No compile/link success is claimed.
+PE inspection: affected executable images are parseable x64 PE32+ files with valid MZ/PE headers and resolved direct imports. Repeated headers in both installed toolchain versions show IMAGE_FILE_RELOCS_STRIPPED, no base-relocation table, while DLL characteristics include DYNAMIC_BASE and HIGH_ENTROPY_VA. This is a conflicting relocation configuration and is the strongest identified cause of error 623.
+DLL resolution: imports directly listed by representative tools resolve to Windows System32 DLLs. Bundled libstdc++ and libgcc DLLs have relocation tables and resolve their listed direct imports. Full dependency-tree inspection tools (Dependencies/dumpbin/llvm-readobj) are not installed.
+Environment: removing MSYS2 and all other PATH entries still reproduced 623. C:\msys64\ucrt64\bin occurs twice in PATH but is not causal based on minimal-PATH retest. No queried GCC, MSYS, MINGW, CYGWIN, LIB/LIBPATH or Python override variables were set.
+Windows process mitigation report: ForceRelocateImages and other relevant ASLR overrides are NOTSET. No relevant running PIO/compiler/KiCad process was present at check time. No registry, system DLL, security, project configuration, or toolchain package was modified.
+Classification: Windows PE relocation/loading incompatibility associated with the locally installed Xtensa executable images. Evidence does not distinguish a package distributed with incorrect PE flags from post-install binary alteration; absent a cached original archive/signature reference, calling it package corruption would be unsubstantiated. A PATH/DLL search conflict is not supported by tests.
+Safe next step: preserve this package and project as-is; have the package publisher/IT validate the 8.4.0+2021r2-patch5 Windows archive and provide a corrected or checksum-verified archive, or diagnose Windows image relocation with a full loader diagnostic tool (e.g. Process Monitor/WinDbg) before any replacement. Do not change system relocation/security settings.
+Logs: build_verbose.log, pinned_gpp_createprocess_error.txt, pinned_gpp_minimalpath.error.txt, pinned_8.4_tool_checks.txt, pinned_8.4_helper_tool_checks.txt, toolchain_pe_audit.txt, toolchain_pe_validation.txt, toolchain_final_environment_checks.txt.

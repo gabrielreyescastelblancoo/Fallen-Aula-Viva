@@ -1,0 +1,61 @@
+AulaViva Session 07 host test evidence
+
+Compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+Command: .\tests\run_host_tests.ps1
+Working directory: AulaViva project root
+Compiler discovery: C:\msys64\ucrt64\bin was added to the PowerShell process PATH before invoking the runner.
+Build flags: -std=c++11 -Wall -Wextra -Werror
+Scope: Host-side C++ tests using the project's Arduino mock. This is not an ESP32-targeted build or a physical hardware test.
+
+Complete test output:
+PASS: simulation produces four valid readings
+PASS: simulation marks readings as simulated
+PASS: simulation values change over time
+PASS: history starts empty
+PASS: history holds exactly the configured capacity
+PASS: history returns newest sample at index zero
+PASS: history overwrites oldest entries after capacity
+PASS: history rejects out-of-range lookup
+PASS: history preserves the reading source
+PASS: statistics handle empty history without inventing an average
+PASS: one sample produces correct summaries for all four measurements
+PASS: one sample does not produce a trend
+PASS: multiple samples produce correct averages minima and maxima
+PASS: trend compares older and recent windows in both directions and stable range
+PASS: statistics exclude stale other-source and duplicate samples and count unavailable data
+PASS: simulated and hardware statistics remain in separate groups
+PASS: valid reading keeps trusted timestamp
+PASS: validation rejects NaN, infinity, reversed bounds and missing source
+PASS: validation rejects negative epoch time
+PASS: new reading receives its trusted wall-clock timestamp
+PASS: cached reading keeps its original measurement timestamp
+PASS: empty snapshot has no usable sensor data
+PASS: partial snapshot retains an available sensor reading
+PASS: unconfigured hardware mode leaves sensor readings unavailable
+PASS: unconfigured sensor states advance safely without simulated fallback
+PASS: CO2 just below warning stays normal
+PASS: CO2 warning threshold is inclusive
+PASS: CO2 high threshold is inclusive
+PASS: invalid-only input reports no valid data
+PASS: stale high value does not create a concentration alert
+PASS: fresh high alert takes priority over unrelated stale data
+PASS: temperature is informational and does not trigger an alert
+PASS: available CO2 with other missing sensors remains usable
+PASS: warning alert appears when partial sensor data crosses threshold
+PASS: alert recovers to normal after the reading falls below warning
+PASS: freshness calculation remains correct across millis wraparound
+PASS: alert manager rejects an unrecognized reading source
+PASS: dashboard labels examples, units and missing values
+PASS: dashboard identifies when no sensor data is available
+PASS: dashboard hides stale values and labels them stale
+PASS: dashboard rejects an unrecognized reading source
+PASS: main-loop Serial.printf outputs all four sensor statuses
+PASS: main-loop Serial output identifies simulated values
+PASS: Serial report includes current values and source-separated statistics
+PASS: Serial status distinguishes outdated readings
+PASS: main loop does not acquire before the measurement interval elapses
+PASS: main loop acquires when the measurement interval elapses
+PASS: main loop measurement timer remains correct across millis wraparound
+RESULT: ALL CHECKS PASSED (0 failed)
+
+Result: 48 passed, 0 failed. The suite verifies host-side software only. No physical sensors, wiring, OLED, power arrangement, enclosure or ESP32 board were tested.

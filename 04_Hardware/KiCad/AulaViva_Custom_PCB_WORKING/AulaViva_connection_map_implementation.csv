@@ -1,0 +1,222 @@
+﻿Net,Reference,Pad,Pin name,Signal type / purpose,Expected level,Endpoints on net
+/3V3,C10,1,,Power/ground,3.3 V,29
+/3V3,C11,1,,Power/ground,3.3 V,29
+/3V3,C12,1,,Power/ground,3.3 V,29
+/3V3,C2,1,,Power/ground,3.3 V,29
+/3V3,C4,1,,Power/ground,3.3 V,29
+/3V3,C8,1,,Power/ground,3.3 V,29
+/3V3,C9,1,,Power/ground,3.3 V,29
+/3V3,J3,1,,Power/ground,3.3 V,29
+/3V3,J4,1,,Power/ground,3.3 V,29
+/3V3,J5,1,,Power/ground,3.3 V,29
+/3V3,J6,1,,Power/ground,3.3 V,29
+/3V3,J8,1,,Power/ground,3.3 V,29
+/3V3,L1,2,,Power/ground,3.3 V,29
+/3V3,R1,1,,Power/ground,3.3 V,29
+/3V3,R14,1,,Power/ground,3.3 V,29
+/3V3,R2,1,,Power/ground,3.3 V,29
+/3V3,R3,1,,Power/ground,3.3 V,29
+/3V3,R4,1,,Power/ground,3.3 V,29
+/3V3,R5,1,,Power/ground,3.3 V,29
+/3V3,R6,1,,Power/ground,3.3 V,29
+/3V3,R7,1,,Power/ground,3.3 V,29
+/3V3,R8,1,,Power/ground,3.3 V,29
+/3V3,R9,1,,Power/ground,3.3 V,29
+/3V3,TP2,1,,Power/ground,3.3 V,29
+/3V3,U1,2,,Power/ground,3.3 V,29
+/3V3,U2,14,,Power/ground,3.3 V,29
+/3V3,U3,5,,Power/ground,3.3 V,29
+/3V3,U3,6,,Power/ground,3.3 V,29
+/3V3,U3,7,,Power/ground,3.3 V,29
+/AUTO_BOOT_B,Q2,1,,Control / GPIO / other,3.3 V logic,2
+/AUTO_BOOT_B,R16,2,,Control / GPIO / other,3.3 V logic,2
+/AUTO_EN_B,Q1,1,,Control / GPIO / other,3.3 V logic,2
+/AUTO_EN_B,R15,2,,Control / GPIO / other,3.3 V logic,2
+/BOOT_N,J6,6,,Control / GPIO / other,3.3 V logic,5
+/BOOT_N,Q2,3,,Control / GPIO / other,3.3 V logic,5
+/BOOT_N,R6,2,,Control / GPIO / other,3.3 V logic,5
+/BOOT_N,SW2,1,,Control / GPIO / other,3.3 V logic,5
+/BOOT_N,U1,25,,Control / GPIO / other,3.3 V logic,5
+/CP_DTR_N,Q1,2,,UART/programming,3.3 V logic,3
+/CP_DTR_N,R16,1,,UART/programming,3.3 V logic,3
+/CP_DTR_N,U3,23,,UART/programming,3.3 V logic,3
+/CP_RST_N,R14,2,,Control / GPIO / other,3.3 V logic,2
+/CP_RST_N,U3,9,,Control / GPIO / other,3.3 V logic,2
+/CP_RTS_N,Q2,2,,Control / GPIO / other,3.3 V logic,3
+/CP_RTS_N,R15,1,,Control / GPIO / other,3.3 V logic,3
+/CP_RTS_N,U3,19,,Control / GPIO / other,3.3 V logic,3
+/EN,C5,1,,Control / GPIO / other,3.3 V logic,6
+/EN,J6,5,,Control / GPIO / other,3.3 V logic,6
+/EN,Q1,3,,Control / GPIO / other,3.3 V logic,6
+/EN,R5,2,,Control / GPIO / other,3.3 V logic,6
+/EN,SW1,1,,Control / GPIO / other,3.3 V logic,6
+/EN,U1,3,,Control / GPIO / other,3.3 V logic,6
+/GND,C1,2,,Power/ground,GND,45
+/GND,C10,2,,Power/ground,GND,45
+/GND,C11,2,,Power/ground,GND,45
+/GND,C12,2,,Power/ground,GND,45
+/GND,C2,2,,Power/ground,GND,45
+/GND,C3,2,,Power/ground,GND,45
+/GND,C4,2,,Power/ground,GND,45
+/GND,C5,2,,Power/ground,GND,45
+/GND,C6,2,,Power/ground,GND,45
+/GND,C7,2,,Power/ground,GND,45
+/GND,C8,2,,Power/ground,GND,45
+/GND,C9,2,,Power/ground,GND,45
+/GND,D4,2,,Power/ground,GND,45
+/GND,D5,2,,Power/ground,GND,45
+/GND,J1,2,,Power/ground,GND,45
+/GND,J2,2,,Power/ground,GND,45
+/GND,J3,2,,Power/ground,GND,45
+/GND,J4,2,,Power/ground,GND,45
+/GND,J5,2,,Power/ground,GND,45
+/GND,J6,2,,Power/ground,GND,45
+/GND,J7,A1,,Power/ground,GND,45
+/GND,J7,A12,,Power/ground,GND,45
+/GND,J7,B1,,Power/ground,GND,45
+/GND,J7,B12,,Power/ground,GND,45
+/GND,J7,SH,,Power/ground,GND,45
+/GND,J8,2,,Power/ground,GND,45
+/GND,R10,2,,Power/ground,GND,45
+/GND,R11,2,,Power/ground,GND,45
+/GND,R13,2,,Power/ground,GND,45
+/GND,SW1,2,,Power/ground,GND,45
+/GND,SW2,2,,Power/ground,GND,45
+/GND,TP3,1,,Power/ground,GND,45
+/GND,U1,1,,Power/ground,GND,45
+/GND,U1,15,,Power/ground,GND,45
+/GND,U1,38,,Power/ground,GND,45
+/GND,U1,39,,Power/ground,GND,45
+/GND,U2,15,,Power/ground,GND,45
+/GND,U2,16,,Power/ground,GND,45
+/GND,U2,17,,Power/ground,GND,45
+/GND,U2,5,,Power/ground,GND,45
+/GND,U2,6,,Power/ground,GND,45
+/GND,U2,7,,Power/ground,GND,45
+/GND,U2,8,,Power/ground,GND,45
+/GND,U3,2,,Power/ground,GND,45
+/GND,U3,25,,Power/ground,GND,45
+/GPIO32,J8,7,,Control / GPIO / other,3.3 V logic,2
+/GPIO32,U1,8,,Control / GPIO / other,3.3 V logic,2
+/GPIO33,J8,8,,Control / GPIO / other,3.3 V logic,2
+/GPIO33,U1,9,,Control / GPIO / other,3.3 V logic,2
+/LED_B_N,D3,1,,Control / GPIO / other,3.3 V logic,2
+/LED_B_N,U1,12,,Control / GPIO / other,3.3 V logic,2
+/LED_B_N_A,D3,2,,Control / GPIO / other,3.3 V logic,2
+/LED_B_N_A,R9,2,,Control / GPIO / other,3.3 V logic,2
+/LED_G_N,D2,1,,Control / GPIO / other,3.3 V logic,2
+/LED_G_N,U1,11,,Control / GPIO / other,3.3 V logic,2
+/LED_G_N_A,D2,2,,Control / GPIO / other,3.3 V logic,2
+/LED_G_N_A,R8,2,,Control / GPIO / other,3.3 V logic,2
+/LED_R_N,D1,1,,Control / GPIO / other,3.3 V logic,2
+/LED_R_N,U1,10,,Control / GPIO / other,3.3 V logic,2
+/LED_R_N_A,D1,2,,Control / GPIO / other,3.3 V logic,2
+/LED_R_N_A,R7,2,,Control / GPIO / other,3.3 V logic,2
+/PMS_RX,J2,4,,UART/programming,3.3 V logic,2
+/PMS_RX,U1,28,,UART/programming,3.3 V logic,2
+/PMS_TX,J2,5,,UART/programming,3.3 V logic,2
+/PMS_TX,U1,27,,UART/programming,3.3 V logic,2
+/PM_RESET_N,J2,6,,Control / GPIO / other,3.3 V logic,2
+/PM_RESET_N,R4,2,,Control / GPIO / other,3.3 V logic,2
+/PM_SET,J2,3,,Control / GPIO / other,3.3 V logic,2
+/PM_SET,R3,2,,Control / GPIO / other,3.3 V logic,2
+/SCL,J3,4,,I2C,3.3 V logic,6
+/SCL,J4,4,,I2C,3.3 V logic,6
+/SCL,J5,4,,I2C,3.3 V logic,6
+/SCL,J8,4,,I2C,3.3 V logic,6
+/SCL,R2,2,,I2C,3.3 V logic,6
+/SCL,U1,36,,I2C,3.3 V logic,6
+/SDA,J3,3,,I2C,3.3 V logic,6
+/SDA,J4,3,,I2C,3.3 V logic,6
+/SDA,J5,3,,I2C,3.3 V logic,6
+/SDA,J8,3,,I2C,3.3 V logic,6
+/SDA,R1,2,,I2C,3.3 V logic,6
+/SDA,U1,33,,I2C,3.3 V logic,6
+/SS_CAP,C3,1,,Control / GPIO / other,3.3 V logic,2
+/SS_CAP,U2,9,,Control / GPIO / other,3.3 V logic,2
+/SW,L1,1,,Control / GPIO / other,3.3 V logic,4
+/SW,U2,1,,Control / GPIO / other,3.3 V logic,4
+/SW,U2,2,,Control / GPIO / other,3.3 V logic,4
+/SW,U2,3,,Control / GPIO / other,3.3 V logic,4
+/UART0_RX,J6,4,,UART/programming,3.3 V logic,4
+/UART0_RX,J8,6,,UART/programming,3.3 V logic,4
+/UART0_RX,U1,34,,UART/programming,3.3 V logic,4
+/UART0_RX,U3,21,,UART/programming,3.3 V logic,4
+/UART0_TX,J6,3,,UART/programming,3.3 V logic,4
+/UART0_TX,J8,5,,UART/programming,3.3 V logic,4
+/UART0_TX,U1,35,,UART/programming,3.3 V logic,4
+/UART0_TX,U3,20,,UART/programming,3.3 V logic,4
+/USB_CC1,J7,A5,,Control / GPIO / other,3.3 V logic,2
+/USB_CC1,R10,1,,Control / GPIO / other,3.3 V logic,2
+/USB_CC2,J7,B5,,Control / GPIO / other,3.3 V logic,2
+/USB_CC2,R11,1,,Control / GPIO / other,3.3 V logic,2
+/USB_DN,D5,4,,Control / GPIO / other,3.3 V logic,2
+/USB_DN,U3,4,,Control / GPIO / other,3.3 V logic,2
+/USB_DNC,D5,3,,Control / GPIO / other,3.3 V logic,3
+/USB_DNC,J7,A7,,Control / GPIO / other,3.3 V logic,3
+/USB_DNC,J7,B7,,Control / GPIO / other,3.3 V logic,3
+/USB_DP,D5,6,,Control / GPIO / other,3.3 V logic,2
+/USB_DP,U3,3,,Control / GPIO / other,3.3 V logic,2
+/USB_DPC,D5,1,,Control / GPIO / other,3.3 V logic,3
+/USB_DPC,J7,A6,,Control / GPIO / other,3.3 V logic,3
+/USB_DPC,J7,B6,,Control / GPIO / other,3.3 V logic,3
+/USB_VBUS,D5,5,,Power/ground,5 V,6
+/USB_VBUS,J7,A4,,Power/ground,5 V,6
+/USB_VBUS,J7,A9,,Power/ground,5 V,6
+/USB_VBUS,J7,B4,,Power/ground,5 V,6
+/USB_VBUS,J7,B9,,Power/ground,5 V,6
+/USB_VBUS,R12,1,,Power/ground,5 V,6
+/USB_VBUS_SENSE,R12,2,,Control / GPIO / other,5 V,3
+/USB_VBUS_SENSE,R13,1,,Control / GPIO / other,5 V,3
+/USB_VBUS_SENSE,U3,8,,Control / GPIO / other,5 V,3
+/VIN_5V,C1,1,,Power/ground,5 V,11
+/VIN_5V,C6,1,,Power/ground,5 V,11
+/VIN_5V,C7,1,,Power/ground,5 V,11
+/VIN_5V,D4,1,,Power/ground,5 V,11
+/VIN_5V,F1,2,,Power/ground,5 V,11
+/VIN_5V,J2,1,,Power/ground,5 V,11
+/VIN_5V,TP1,1,,Power/ground,5 V,11
+/VIN_5V,U2,10,,Power/ground,5 V,11
+/VIN_5V,U2,11,,Power/ground,5 V,11
+/VIN_5V,U2,12,,Power/ground,5 V,11
+/VIN_5V,U2,13,,Power/ground,5 V,11
+/VIN_RAW,F1,1,,Control / GPIO / other,3.3 V logic,2
+/VIN_RAW,J1,1,,Control / GPIO / other,3.3 V logic,2
+unconnected-(J2-Pin_7-Pad7),J2,7,,Control / GPIO / other,3.3 V logic,1
+unconnected-(J2-Pin_8-Pad8),J2,8,,Control / GPIO / other,3.3 V logic,1
+unconnected-(J7-SBU1-PadA8),J7,A8,,Control / GPIO / other,3.3 V logic,1
+unconnected-(J7-SBU2-PadB8),J7,B8,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO2-Pad24),U1,24,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO4-Pad26),U1,26,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO5-Pad29),U1,29,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO12-Pad14),U1,14,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO13-Pad16),U1,16,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO14-Pad13),U1,13,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO15-Pad23),U1,23,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO18-Pad30),U1,30,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO19-Pad31),U1,31,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO23-Pad37),U1,37,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO34-Pad6),U1,6,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-IO35-Pad7),U1,7,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad17),U1,17,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad18),U1,18,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad19),U1,19,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad20),U1,20,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad21),U1,21,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad22),U1,22,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-NC-Pad32),U1,32,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-SENSOR_VN-Pad5),U1,5,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U1-SENSOR_VP-Pad4),U1,4,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U2-PG-Pad4),U2,4,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-NC-Pad10),U3,10,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-NC-Pad16),U3,16,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-RS485/GPIO.2-Pad12),U3,12,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-SUSPEND-Pad17),U3,17,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{CTS}-Pad18),U3,18,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{DCD}-Pad24),U3,24,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{DSR}-Pad22),U3,22,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{RI}/CLK-Pad1),U3,1,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{RXT}/GPIO.1-Pad13),U3,13,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{SUSPEND}-Pad15),U3,15,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{TXT}/GPIO.0-Pad14),U3,14,,Control / GPIO / other,3.3 V logic,1
+unconnected-(U3-~{WAKEUP}/GPIO.3-Pad11),U3,11,,Control / GPIO / other,3.3 V logic,1

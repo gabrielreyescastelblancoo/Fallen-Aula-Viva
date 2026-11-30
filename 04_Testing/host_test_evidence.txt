@@ -1,0 +1,33 @@
+AulaViva host test evidence
+
+Compiler: g++.exe (Rev4, Built by MSYS2 project) 16.2.0
+Command: .\tests\run_host_tests.ps1 (run from the project root with C:\msys64\ucrt64\bin added to the process PATH)
+Scope: host-side C++ software checks using the project's Arduino mock. This is not an ESP32 target build or a physical hardware test.
+
+Complete test output:
+PASS: simulation produces four valid readings
+PASS: simulation marks readings as simulated
+PASS: simulation values change over time
+PASS: history starts empty
+PASS: history holds exactly the configured capacity
+PASS: history returns newest sample at index zero
+PASS: history overwrites oldest entries after capacity
+PASS: history rejects out-of-range lookup
+PASS: history preserves the reading source
+PASS: valid reading keeps trusted timestamp
+PASS: validation rejects NaN, infinity, reversed bounds and missing source
+PASS: validation rejects negative epoch time
+PASS: CO2 just below warning stays normal
+PASS: CO2 warning threshold is inclusive
+PASS: CO2 high threshold is inclusive
+PASS: invalid-only input reports no valid data
+PASS: stale high value does not create a concentration alert
+PASS: fresh high alert takes priority over unrelated stale data
+PASS: temperature is informational and does not trigger an alert
+PASS: dashboard labels examples, units and missing values
+PASS: dashboard identifies when no sensor data is available
+PASS: main-loop Serial.printf outputs all four sensor statuses
+PASS: main-loop Serial output identifies simulated values
+RESULT: ALL CHECKS PASSED (0 failed)
+
+Result: 23 passed, 0 failed. The suite was executed on the host; no physical sensors, wiring, OLED, power arrangement or ESP32 board were tested.

@@ -1,0 +1,349 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-20T21:58:16",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "PMS5003_Adapter.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segmento en Edge.Cuts",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 2.0
+                    },
+                    "uuid": "71ce0a76-ca31-41ba-8e9a-21dec5613594"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segmento en Edge.Cuts",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 2.0
+                    },
+                    "uuid": "71ce0a76-ca31-41ba-8e9a-21dec5613594"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segmento en Edge.Cuts",
+                    "pos": {
+                        "x": 2.0,
+                        "y": 30.0
+                    },
+                    "uuid": "4ff76e3e-1f33-43c5-978b-92ac416d44d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Círculo de TP1 en F.Silkscreen",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 13.0
+                    },
+                    "uuid": "f32c2400-7c92-439b-9fd5-4d49ae8d64ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Círculo de TP2 en F.Silkscreen",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 17.0
+                    },
+                    "uuid": "ce2dbbfc-ccbe-4599-9f99-d1ec35af1162"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de J1 en F.Silkscreen",
+                    "pos": {
+                        "x": 6.62,
+                        "y": 9.38
+                    },
+                    "uuid": "c513cdab-35aa-4b85-8a43-e502d5e8cccb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de J1 en F.Silkscreen",
+                    "pos": {
+                        "x": 6.62,
+                        "y": 9.38
+                    },
+                    "uuid": "c513cdab-35aa-4b85-8a43-e502d5e8cccb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de J1 en F.Silkscreen",
+                    "pos": {
+                        "x": 9.27,
+                        "y": 9.38
+                    },
+                    "uuid": "6e198305-9ed3-441a-9c83-e4c480581d7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segmento de J1 en F.Silkscreen",
+                    "pos": {
+                        "x": 9.27,
+                        "y": 9.38
+                    },
+                    "uuid": "6e198305-9ed3-441a-9c83-e4c480581d7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] de J2 en F.Cu",
+                    "pos": {
+                        "x": 19.3,
+                        "y": 22.9
+                    },
+                    "uuid": "6c911fec-274b-44cc-9bc3-f34de4140845"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad MP [<no net>] de J2 en F.Cu",
+                    "pos": {
+                        "x": 5.45,
+                        "y": 22.9
+                    },
+                    "uuid": "104d52e9-09a2-4855-ada3-feae709c0575"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_5V] de TP1 en F.Cu",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 13.0
+                    },
+                    "uuid": "604ff757-4642-4290-9c7e-ca005853f85b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 4 [PMS_RX] de J1",
+                    "pos": {
+                        "x": 15.62,
+                        "y": 8.0
+                    },
+                    "uuid": "89a224d0-2892-4dac-9164-d6fb2735632e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 5 [PMS_TX] de J1",
+                    "pos": {
+                        "x": 18.16,
+                        "y": 8.0
+                    },
+                    "uuid": "dd628ae6-6d75-4c61-b631-eaeff218a0a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] de TP2 en F.Cu",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 17.0
+                    },
+                    "uuid": "bfc04a79-e7e9-428d-bc57-5159f8f7d4f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 1 [VIN_5V] de J1",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 8.0
+                    },
+                    "uuid": "ba8675b3-2fc3-47cb-a47e-ec4f5cf4362c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 1 [VIN_5V] de J1",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 8.0
+                    },
+                    "uuid": "ba8675b3-2fc3-47cb-a47e-ec4f5cf4362c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 2 [GND] de J1",
+                    "pos": {
+                        "x": 10.54,
+                        "y": 8.0
+                    },
+                    "uuid": "b560834e-8e6a-46de-9bf1-23c7a18c61a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 2 [GND] de J1",
+                    "pos": {
+                        "x": 10.54,
+                        "y": 8.0
+                    },
+                    "uuid": "b560834e-8e6a-46de-9bf1-23c7a18c61a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad PTH 3 [PM_SET] de J1",
+                    "pos": {
+                        "x": 13.08,
+                        "y": 8.0
+                    },
+                    "uuid": "bec86981-3a78-4483-a4c8-294c64adbae0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

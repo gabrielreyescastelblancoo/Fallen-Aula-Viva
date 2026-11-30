@@ -1,0 +1,1763 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-24T19:01:56",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d2a006bd-4cf8-4017-ad57-81bb6ee13b28",
+            "violations": [
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_JST'",
+                    "items": [
+                        {
+                            "description": "Símbolo J1 [Conn_01x02]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 35.56
+                            },
+                            "uuid": "7e68b5b5-c8ef-401c-ab96-69b3380a93fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J1 [Conn_01x02]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 35.56
+                            },
+                            "uuid": "7e68b5b5-c8ef-401c-ab96-69b3380a93fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'power'",
+                    "items": [
+                        {
+                            "description": "Símbolo #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 195.58
+                            },
+                            "uuid": "d233aad2-68d3-4155-b648-aa5f984ea2af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J2 [Conn_01x08]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 105.41
+                            },
+                            "uuid": "79ced453-aefa-41b8-93d0-5849afa2e5d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J2 [Conn_01x08]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 105.41
+                            },
+                            "uuid": "79ced453-aefa-41b8-93d0-5849afa2e5d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J3 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 134.62
+                            },
+                            "uuid": "64ce6978-e9c8-463c-b3c4-4993f3509172"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J3 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 134.62
+                            },
+                            "uuid": "64ce6978-e9c8-463c-b3c4-4993f3509172"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J4 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 154.94
+                            },
+                            "uuid": "8422958a-ae53-4536-971a-fbdb3ad187df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J4 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 154.94
+                            },
+                            "uuid": "8422958a-ae53-4536-971a-fbdb3ad187df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J5 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 175.26
+                            },
+                            "uuid": "b67d0455-f82b-43b0-a0d4-686195480d0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J5 [Conn_01x04]",
+                            "pos": {
+                                "x": 39.37,
+                                "y": 175.26
+                            },
+                            "uuid": "b67d0455-f82b-43b0-a0d4-686195480d0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'power'",
+                    "items": [
+                        {
+                            "description": "Símbolo #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 49.53,
+                                "y": 195.58
+                            },
+                            "uuid": "b14136df-0806-4170-8ee8-875c9a52c5f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Fuse'",
+                    "items": [
+                        {
+                            "description": "Símbolo F1 [Polyfuse]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 35.56
+                            },
+                            "uuid": "34c8471e-9e71-4278-9357-8a5f16792551"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo F1 [Polyfuse]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 35.56
+                            },
+                            "uuid": "34c8471e-9e71-4278-9357-8a5f16792551"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'power'",
+                    "items": [
+                        {
+                            "description": "Símbolo #FLG03 [PWR_FLAG]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 195.58
+                            },
+                            "uuid": "a5741e2a-8a15-4be1-ad0f-47dffe6006b7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C1 [C]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 25.4
+                            },
+                            "uuid": "fb78a020-a398-4e70-ab2b-925b514e575f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C1 [C]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 25.4
+                            },
+                            "uuid": "fb78a020-a398-4e70-ab2b-925b514e575f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Diode_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo D4 [D_TVS]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 35.56
+                            },
+                            "uuid": "441559b6-8da8-4134-826d-5eb611644cc5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo D4 [D_TVS]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 35.56
+                            },
+                            "uuid": "441559b6-8da8-4134-826d-5eb611644cc5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C7 [C]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 46.99
+                            },
+                            "uuid": "5b715f1b-203b-4ba2-8c49-aedfecd532bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C7 [C]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 46.99
+                            },
+                            "uuid": "5b715f1b-203b-4ba2-8c49-aedfecd532bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C6 [C]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 54.61
+                            },
+                            "uuid": "2e511571-7f3f-4ff5-b790-aedb62cc2cfe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C6 [C]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 54.61
+                            },
+                            "uuid": "2e511571-7f3f-4ff5-b790-aedb62cc2cfe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R3 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 106.68
+                            },
+                            "uuid": "05056391-162e-41bb-814f-2464dad7d4d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R3 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 106.68
+                            },
+                            "uuid": "05056391-162e-41bb-814f-2464dad7d4d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R4 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 120.65
+                            },
+                            "uuid": "52d2ea7e-59cf-478f-93cf-db67a9167a83"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R4 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 120.65
+                            },
+                            "uuid": "52d2ea7e-59cf-478f-93cf-db67a9167a83"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R1 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 133.35
+                            },
+                            "uuid": "71e0d316-0055-4860-91f6-08bea5ad6db8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R1 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 133.35
+                            },
+                            "uuid": "71e0d316-0055-4860-91f6-08bea5ad6db8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R2 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 147.32
+                            },
+                            "uuid": "c735ad44-e898-46b3-9225-873dfd15b348"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R2 [R]",
+                            "pos": {
+                                "x": 74.93,
+                                "y": 147.32
+                            },
+                            "uuid": "c735ad44-e898-46b3-9225-873dfd15b348"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Package_DFN_QFN'",
+                    "items": [
+                        {
+                            "description": "Símbolo U2 [TPS62130]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 46.99
+                            },
+                            "uuid": "507ce1fd-85cc-40ec-bef9-3c09a0c5e916"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Regulator_Switching'",
+                    "items": [
+                        {
+                            "description": "Símbolo U2 [TPS62130]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 46.99
+                            },
+                            "uuid": "507ce1fd-85cc-40ec-bef9-3c09a0c5e916"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C3 [C]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 69.85
+                            },
+                            "uuid": "f24a50cd-e882-4e8e-a441-4ff9008094f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C3 [C]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 69.85
+                            },
+                            "uuid": "f24a50cd-e882-4e8e-a441-4ff9008094f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP1 [TestPoint]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 180.34
+                            },
+                            "uuid": "dd94dfb4-5001-4b21-82ee-05dbc0cfd681"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP1 [TestPoint]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 180.34
+                            },
+                            "uuid": "dd94dfb4-5001-4b21-82ee-05dbc0cfd681"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Inductor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo L1 [L]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 39.37
+                            },
+                            "uuid": "336fb74a-e00c-4799-905a-0e11024aaf5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo L1 [L]",
+                            "pos": {
+                                "x": 115.57,
+                                "y": 39.37
+                            },
+                            "uuid": "336fb74a-e00c-4799-905a-0e11024aaf5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP2 [TestPoint]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 180.34
+                            },
+                            "uuid": "209cc95f-88d1-4f5f-a5c2-b71c45b10e4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP2 [TestPoint]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 180.34
+                            },
+                            "uuid": "209cc95f-88d1-4f5f-a5c2-b71c45b10e4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C2 [C]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 25.4
+                            },
+                            "uuid": "dddbbcd0-91ca-432c-9494-f2a2340f82a3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C2 [C]",
+                            "pos": {
+                                "x": 125.73,
+                                "y": 25.4
+                            },
+                            "uuid": "dddbbcd0-91ca-432c-9494-f2a2340f82a3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Button_Switch_THT'",
+                    "items": [
+                        {
+                            "description": "Símbolo SW1 [SW_Push]",
+                            "pos": {
+                                "x": 129.54,
+                                "y": 44.45
+                            },
+                            "uuid": "321a0969-333f-44ee-a819-7661fbbad7b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Switch'",
+                    "items": [
+                        {
+                            "description": "Símbolo SW1 [SW_Push]",
+                            "pos": {
+                                "x": 129.54,
+                                "y": 44.45
+                            },
+                            "uuid": "321a0969-333f-44ee-a819-7661fbbad7b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'TestPoint'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP3 [TestPoint]",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 180.34
+                            },
+                            "uuid": "bef3571c-2224-4c4b-b559-58a50c6fe4c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector'",
+                    "items": [
+                        {
+                            "description": "Símbolo TP3 [TestPoint]",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 180.34
+                            },
+                            "uuid": "bef3571c-2224-4c4b-b559-58a50c6fe4c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Button_Switch_THT'",
+                    "items": [
+                        {
+                            "description": "Símbolo SW2 [SW_Push]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 44.45
+                            },
+                            "uuid": "826874ce-7e55-43b6-876b-119fa09c8022"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Switch'",
+                    "items": [
+                        {
+                            "description": "Símbolo SW2 [SW_Push]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 44.45
+                            },
+                            "uuid": "826874ce-7e55-43b6-876b-119fa09c8022"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R5 [R]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 44.45
+                            },
+                            "uuid": "8da527da-e475-4517-8357-f102c9bae029"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R5 [R]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 44.45
+                            },
+                            "uuid": "8da527da-e475-4517-8357-f102c9bae029"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R6 [R]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 57.15
+                            },
+                            "uuid": "3b95daa1-3990-4917-a50e-197d4b832a43"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R6 [R]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 57.15
+                            },
+                            "uuid": "3b95daa1-3990-4917-a50e-197d4b832a43"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C4 [C]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 25.4
+                            },
+                            "uuid": "9e0108f7-f754-4a96-b6c7-dd4bd0b11427"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C4 [C]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 25.4
+                            },
+                            "uuid": "9e0108f7-f754-4a96-b6c7-dd4bd0b11427"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C5 [C]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 39.37
+                            },
+                            "uuid": "59eaa610-34b9-48f5-a435-2f43f1c48929"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C5 [C]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 39.37
+                            },
+                            "uuid": "59eaa610-34b9-48f5-a435-2f43f1c48929"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C8 [C]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 53.34
+                            },
+                            "uuid": "a027beac-d91f-448d-b943-e6f762a2bd41"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C8 [C]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 53.34
+                            },
+                            "uuid": "a027beac-d91f-448d-b943-e6f762a2bd41"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'RF_Module'",
+                    "items": [
+                        {
+                            "description": "Símbolo U1 [ESP32-WROOM-32E]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 88.9
+                            },
+                            "uuid": "bcbf16ec-3305-4294-9a40-9040d4321cf2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R7 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 25.4
+                            },
+                            "uuid": "eb565de6-75ab-4740-a3e1-db6f12dd51f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R7 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 25.4
+                            },
+                            "uuid": "eb565de6-75ab-4740-a3e1-db6f12dd51f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R8 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 39.37
+                            },
+                            "uuid": "8619ddc9-ebb0-423a-a4da-3f753519ae7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R8 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 39.37
+                            },
+                            "uuid": "8619ddc9-ebb0-423a-a4da-3f753519ae7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R9 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 53.34
+                            },
+                            "uuid": "e1647e1d-c8d0-453a-8130-9f722ebe1b96"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R9 [R]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 53.34
+                            },
+                            "uuid": "e1647e1d-c8d0-453a-8130-9f722ebe1b96"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'LED_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo D1 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 25.4
+                            },
+                            "uuid": "662ec584-a463-4158-be12-59fe8a4a6477"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo D1 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 25.4
+                            },
+                            "uuid": "662ec584-a463-4158-be12-59fe8a4a6477"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'LED_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo D2 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 39.37
+                            },
+                            "uuid": "5ee706b7-7a6d-45f3-88be-1cd4a586b159"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo D2 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 39.37
+                            },
+                            "uuid": "5ee706b7-7a6d-45f3-88be-1cd4a586b159"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'LED_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo D3 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 53.34
+                            },
+                            "uuid": "f3bd0ce5-8aac-41bf-a497-4aa9242e5e09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo D3 [LED]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 53.34
+                            },
+                            "uuid": "f3bd0ce5-8aac-41bf-a497-4aa9242e5e09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J6 [Conn_01x06]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 68.58
+                            },
+                            "uuid": "b8bdb122-1ece-489b-9757-7c29f062499c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J6 [Conn_01x06]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 68.58
+                            },
+                            "uuid": "b8bdb122-1ece-489b-9757-7c29f062499c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector'",
+                    "items": [
+                        {
+                            "description": "Símbolo J7 [USB_C_Receptacle_USB2.0_16P]",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 46.99
+                            },
+                            "uuid": "d7a44d71-1f9f-49e2-817d-685aa926ccea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R10 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 100.33
+                            },
+                            "uuid": "6971a361-429e-4528-92bf-14d2f2835dde"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R10 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 100.33
+                            },
+                            "uuid": "6971a361-429e-4528-92bf-14d2f2835dde"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R11 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 115.57
+                            },
+                            "uuid": "61bc8982-c63a-41e6-9904-ca58b66e3c69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R11 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 115.57
+                            },
+                            "uuid": "61bc8982-c63a-41e6-9904-ca58b66e3c69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Package_TO_SOT_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo D5 [USBLC6-2P6]",
+                            "pos": {
+                                "x": 364.49,
+                                "y": 48.26
+                            },
+                            "uuid": "fb50a02a-508f-400e-9722-49f6f91afbdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Power_Protection'",
+                    "items": [
+                        {
+                            "description": "Símbolo D5 [USBLC6-2P6]",
+                            "pos": {
+                                "x": 364.49,
+                                "y": 48.26
+                            },
+                            "uuid": "fb50a02a-508f-400e-9722-49f6f91afbdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R12 [R]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 105.41
+                            },
+                            "uuid": "6dcfcaee-a469-484b-bc3e-48ec4b6e6a06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R12 [R]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 105.41
+                            },
+                            "uuid": "6dcfcaee-a469-484b-bc3e-48ec4b6e6a06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R13 [R]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 119.38
+                            },
+                            "uuid": "e1754d67-6a94-438e-9484-b8d5bf2d747e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R13 [R]",
+                            "pos": {
+                                "x": 373.38,
+                                "y": 119.38
+                            },
+                            "uuid": "e1754d67-6a94-438e-9484-b8d5bf2d747e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R15 [R]",
+                            "pos": {
+                                "x": 397.51,
+                                "y": 124.46
+                            },
+                            "uuid": "1b2baa54-19a9-45d6-8311-b801df6083e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R15 [R]",
+                            "pos": {
+                                "x": 397.51,
+                                "y": 124.46
+                            },
+                            "uuid": "1b2baa54-19a9-45d6-8311-b801df6083e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Package_TO_SOT_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo Q1 [Q_NPN_BEC]",
+                            "pos": {
+                                "x": 397.51,
+                                "y": 149.86
+                            },
+                            "uuid": "360e488f-9e7a-40eb-a924-dab39edc7555"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Símbolo Q1 [Q_NPN_BEC]",
+                            "pos": {
+                                "x": 397.51,
+                                "y": 149.86
+                            },
+                            "uuid": "360e488f-9e7a-40eb-a924-dab39edc7555"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R14 [R]",
+                            "pos": {
+                                "x": 405.13,
+                                "y": 105.41
+                            },
+                            "uuid": "422df524-eedb-4aca-bad6-f216fa591ed6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R14 [R]",
+                            "pos": {
+                                "x": 405.13,
+                                "y": 105.41
+                            },
+                            "uuid": "422df524-eedb-4aca-bad6-f216fa591ed6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Package_DFN_QFN'",
+                    "items": [
+                        {
+                            "description": "Símbolo U3 [CP2102N-Axx-xQFN24]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 54.61
+                            },
+                            "uuid": "f64c05ae-ce82-4bb5-abb6-804af38234ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Interface_USB'",
+                    "items": [
+                        {
+                            "description": "Símbolo U3 [CP2102N-Axx-xQFN24]",
+                            "pos": {
+                                "x": 406.4,
+                                "y": 54.61
+                            },
+                            "uuid": "f64c05ae-ce82-4bb5-abb6-804af38234ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C9 [C]",
+                            "pos": {
+                                "x": 415.29,
+                                "y": 105.41
+                            },
+                            "uuid": "2bc80f27-1931-47b2-9b6b-ff7736b0d586"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C9 [C]",
+                            "pos": {
+                                "x": 415.29,
+                                "y": 105.41
+                            },
+                            "uuid": "2bc80f27-1931-47b2-9b6b-ff7736b0d586"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C10 [C]",
+                            "pos": {
+                                "x": 415.29,
+                                "y": 119.38
+                            },
+                            "uuid": "3ebd33c6-bc0f-4c90-b5a2-d57101a3defc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C10 [C]",
+                            "pos": {
+                                "x": 415.29,
+                                "y": 119.38
+                            },
+                            "uuid": "3ebd33c6-bc0f-4c90-b5a2-d57101a3defc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Resistor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo R16 [R]",
+                            "pos": {
+                                "x": 425.45,
+                                "y": 124.46
+                            },
+                            "uuid": "c55f4da3-451c-4939-9530-7a629877b77f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo R16 [R]",
+                            "pos": {
+                                "x": 425.45,
+                                "y": 124.46
+                            },
+                            "uuid": "c55f4da3-451c-4939-9530-7a629877b77f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Package_TO_SOT_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo Q2 [Q_NPN_BEC]",
+                            "pos": {
+                                "x": 425.45,
+                                "y": 149.86
+                            },
+                            "uuid": "3a527c7d-d967-426e-baf7-5d87bc9e7947"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Símbolo Q2 [Q_NPN_BEC]",
+                            "pos": {
+                                "x": 425.45,
+                                "y": 149.86
+                            },
+                            "uuid": "3a527c7d-d967-426e-baf7-5d87bc9e7947"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'MountingHole'",
+                    "items": [
+                        {
+                            "description": "Símbolo H1 [MountingHole]",
+                            "pos": {
+                                "x": 430.53,
+                                "y": 154.94
+                            },
+                            "uuid": "ba6d889e-6f58-4745-b379-7146e67200af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Símbolo H1 [MountingHole]",
+                            "pos": {
+                                "x": 430.53,
+                                "y": 154.94
+                            },
+                            "uuid": "ba6d889e-6f58-4745-b379-7146e67200af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C11 [C]",
+                            "pos": {
+                                "x": 435.61,
+                                "y": 105.41
+                            },
+                            "uuid": "9a743442-b2e0-421b-beb4-9107f3a31844"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C11 [C]",
+                            "pos": {
+                                "x": 435.61,
+                                "y": 105.41
+                            },
+                            "uuid": "9a743442-b2e0-421b-beb4-9107f3a31844"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Capacitor_SMD'",
+                    "items": [
+                        {
+                            "description": "Símbolo C12 [C]",
+                            "pos": {
+                                "x": 435.61,
+                                "y": 119.38
+                            },
+                            "uuid": "011cc5ff-5a85-4f9d-9c7f-0ad3e74e1976"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Device'",
+                    "items": [
+                        {
+                            "description": "Símbolo C12 [C]",
+                            "pos": {
+                                "x": 435.61,
+                                "y": 119.38
+                            },
+                            "uuid": "011cc5ff-5a85-4f9d-9c7f-0ad3e74e1976"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'MountingHole'",
+                    "items": [
+                        {
+                            "description": "Símbolo H2 [MountingHole]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 154.94
+                            },
+                            "uuid": "bc721ad6-3665-405f-ab6d-432578057601"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Símbolo H2 [MountingHole]",
+                            "pos": {
+                                "x": 444.5,
+                                "y": 154.94
+                            },
+                            "uuid": "bc721ad6-3665-405f-ab6d-432578057601"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'Connector_PinHeader_2.54mm'",
+                    "items": [
+                        {
+                            "description": "Símbolo J8 [Conn_01x08]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 80.01
+                            },
+                            "uuid": "26f42bab-0590-488c-8438-f35468746f5c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Símbolo J8 [Conn_01x08]",
+                            "pos": {
+                                "x": 449.58,
+                                "y": 80.01
+                            },
+                            "uuid": "26f42bab-0590-488c-8438-f35468746f5c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'MountingHole'",
+                    "items": [
+                        {
+                            "description": "Símbolo H3 [MountingHole]",
+                            "pos": {
+                                "x": 459.74,
+                                "y": 154.94
+                            },
+                            "uuid": "51297b77-6730-4b81-86fc-8cf4ad3476e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Símbolo H3 [MountingHole]",
+                            "pos": {
+                                "x": 459.74,
+                                "y": 154.94
+                            },
+                            "uuid": "51297b77-6730-4b81-86fc-8cf4ad3476e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de huellas 'MountingHole'",
+                    "items": [
+                        {
+                            "description": "Símbolo H4 [MountingHole]",
+                            "pos": {
+                                "x": 474.98,
+                                "y": 154.94
+                            },
+                            "uuid": "c8e452d6-55ce-4654-b56e-d0a7b0b34829"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "La configuración actual no incluye la biblioteca de símbolos 'Mechanical'",
+                    "items": [
+                        {
+                            "description": "Símbolo H4 [MountingHole]",
+                            "pos": {
+                                "x": 474.98,
+                                "y": 154.94
+                            },
+                            "uuid": "c8e452d6-55ce-4654-b56e-d0a7b0b34829"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "AulaViva_Custom_PCB.kicad_sch"
+}
