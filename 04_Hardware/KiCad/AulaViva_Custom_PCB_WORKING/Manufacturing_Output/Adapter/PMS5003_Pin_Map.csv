@@ -1,9 +1,0 @@
-﻿Motherboard J2 pin,Cable1 conductor,Adapter J1 pin,Adapter J2 pin,PMS5003 pin,Signal,Net,Electrical level,Notes
-1,1,1,1,1,VCC,VIN_5V,5 V power,Straight through; use supplied sensor lead only after connector fit is confirmed.
-2,2,2,2,2,GND,GND,Common ground,Straight through.
-3,3,3,3,3,SET,PM_SET,3.3 V TTL input,Low enters sleep; high/open normal operation.
-4,4,4,4,4,RXD,PMS_RX,3.3 V TTL input,Host TX to sensor RXD.
-5,5,5,5,5,TXD,PMS_TX,3.3 V TTL output,Sensor TXD to host RX.
-6,6,6,6,6,RESET,PM_RESET_N,3.3 V TTL active low,Straight through.
-7,7,7,7,7,NC,,Not connected,No route; Plantower specifies do not connect.
-8,8,8,8,8,NC,,Not connected,No route; Plantower specifies do not connect.

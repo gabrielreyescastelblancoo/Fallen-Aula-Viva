@@ -1,12 +1,12 @@
 # KiCad projects
 
-This folder contains the initial PCB study and the later working design. Use the working project for current electrical review. The initial `AulaViva_Custom_PCB` project and the dated backup folders are preserved as historical versions.
+This folder contains the initial PCB study and the later working design. Use the working project for current electrical review. Earlier backups and intermediate notes remain local and are excluded from the public set.
 
 ## Current working project
 
 Open `AulaViva_Custom_PCB_WORKING/AulaViva_Custom_PCB.kicad_pro` in KiCad 10.0.8. It contains the native schematic and PCB, local footprints, engineering files, and an existing manufacturing-output folder.
 
-The latest recorded read-only validation is in `../../04_Testing/Final_Validation_2026-11-24_185759/` and is summarized in the [digital handoff](../../FINAL_DIGITAL_HANDOFF.md): ERC 0 violations; DRC 0 violations, 0 unconnected items, and 0 schematic-parity issues. Zone refill for that DRC check was not saved to the PCB. These checks do not verify component-manufacturer compatibility, physical operation, or fabrication-service limits. No hardware tests have been performed.
+The [retained manufacturing archive](AulaViva_Custom_PCB_WORKING/Manufacturing_Output/AulaViva_Manufacturing_Package_2026-11-29.zip) contains ERC and DRC reports dated 2026-11-22. They report zero violations and unconnected items, with several checks ignored. These CAD reports do not verify component-manufacturer compatibility, physical operation, or fabrication-service limits. No hardware tests have been performed.
 
 ## Initial PCB study
 
