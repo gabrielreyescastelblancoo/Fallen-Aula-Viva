@@ -1,2 +1,0 @@
-19:03:45: Error: Can't create registry key 'HKCU\Software\kicad-cli' (error 5: Acceso denegado.)
-19:03:45: Error: Can't open registry key 'HKCU\Software\kicad-cli' (error 5: Acceso denegado.)

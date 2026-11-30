@@ -1,5 +1,0 @@
-El sistema no puede ejecutar el programa especificado.
-*** [.pio\build\esp32dev\src\AulaViva.cpp.o] Error 1
-El sistema no puede ejecutar el programa especificado.
-*** [.pio\build\esp32dev\src\BLECommunication.cpp.o] Error 1
-========================= [FAILED] Took 46.75 seconds =========================

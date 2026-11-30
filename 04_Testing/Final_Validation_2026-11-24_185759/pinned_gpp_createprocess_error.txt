@@ -1,9 +1,0 @@
-TYPE=System.Management.Automation.MethodInvocationException
-MESSAGE=Exception calling "Start" with "1" argument(s): "An error occurred trying to start process '%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-g++.exe' with working directory '%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin'. {Reasignación no válida del archivo DLL del sistema}
-El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
-La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva."
-TYPE=System.ComponentModel.Win32Exception
-MESSAGE=An error occurred trying to start process '%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin\xtensa-esp32-elf-g++.exe' with working directory '%USERPROFILE%\.platformio\packages\toolchain-xtensa-esp32@8.4.0+2021r2-patch5\bin'. {Reasignación no válida del archivo DLL del sistema}
-El archivo DLL del sistema %hs se ha reasignado en la memoria. La aplicación no funcionará correctamente.
-La reasignación ocurrió porque la DLL %hs ocupa un intervalo de direcciones reservado para las DLL del sistema de Windows. Debe ponerse en contacto con el fabricante que proporciona la DLL para obtener una nueva.
-WIN32_ERROR=623

@@ -1,2 +1,0 @@
-Se encontraron 115 violaciones
-Informe ERC guardado en %PROJECT_ROOT%/04_Testing/Final_Validation_2026-11-24_185759/kicad_reports/main_erc.json
