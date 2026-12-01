@@ -4,7 +4,7 @@ if (-not $compiler) {
   Write-Output 'No host C++ compiler was found. Install MinGW-w64 g++ or LLVM clang++ and run this script again.'
   exit 2
 }
-$root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
+$root = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $sketch = Join-Path $root '03_Software/AulaViva'
 $out = Join-Path $env:TEMP 'aulaviva_host_tests.exe'
 $sources = @(

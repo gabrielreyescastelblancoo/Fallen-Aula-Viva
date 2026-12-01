@@ -23,8 +23,8 @@ Wi-Fi is optional. To enable it, copy `AulaViva/Firmware/include/WifiSecrets.h.e
 The sketch's module boundaries and behavior are described in [software architecture](software_architecture.md). Run the host and Dashboard checks from the repository root with:
 
 ```powershell
-.\tests\run_host_tests.ps1
-node --test tests\dashboard_api.test.cjs
+.\03_Software\tests\run_host_tests.ps1
+node --test .\03_Software\tests\dashboard_api.test.cjs
 node --check .\03_Software\AulaViva\Dashboard\script.js
 ```
 

@@ -1,11 +1,11 @@
 # Host-side software checks
 
-The host harness in `tests/host/test_aulaviva.cpp` exercises the C++ helpers and modules in the legacy sketch at `03_Software/AulaViva/`. It uses a small `Arduino.h` substitute for time and Serial output. It does not compile the separate PlatformIO firmware in `03_Software/AulaViva/Firmware`, or test electrical behavior or sensor accuracy.
+The host harness in `03_Software/tests/host/test_aulaviva.cpp` exercises the C++ helpers and modules in the legacy sketch at `03_Software/AulaViva/`. It uses a small `Arduino.h` substitute for time and Serial output. It does not compile the separate PlatformIO firmware in `03_Software/AulaViva/Firmware`, or test electrical behavior or sensor accuracy.
 
 From PowerShell at the project root, run:
 
 ```powershell
-.\tests\run_host_tests.ps1
+.\03_Software\tests\run_host_tests.ps1
 ```
 
 The script looks for `g++` or `clang++`, compiles the application pieces and test harness as C++11 with `-Wall -Wextra -Werror`, then runs the resulting executable. It returns an explanatory error if neither compiler is installed. The executable is placed in the system temporary folder.
@@ -18,7 +18,7 @@ The suite covers:
 - Anomaly detection with source-separated baselines, PM2.5 change checks, quality exclusions, confirmation and recovery states, stale data, timer rollover, gaps, and reversals.
 - Simulated cadence fixtures and PMS5003 frame validation, including PM field selection.
 
-The Dashboard/API contract has a separate Node test suite. From the repository root, run `node --test tests/dashboard_api.test.cjs`. The 2026-11-29 run passed all 9 tests. Check Dashboard JavaScript syntax with `node --check .\03_Software\AulaViva\Dashboard\script.js`.
+The Dashboard/API contract has a separate Node test suite. From the repository root, run `node --test .\03_Software\tests\dashboard_api.test.cjs`. The 2026-11-29 run passed all 9 tests. Check Dashboard JavaScript syntax with `node --check .\03_Software\AulaViva\Dashboard\script.js`.
 
 ## Recorded host result
 

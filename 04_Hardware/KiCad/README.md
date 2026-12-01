@@ -10,4 +10,4 @@ The [retained manufacturing archive](AulaViva_Custom_PCB_WORKING/Manufacturing_O
 
 ## Initial PCB study
 
-`AulaViva_Custom_PCB/` contains the first schematic and placement study. Its 2026-11-12 validation results are historical and do not describe the working project. The study's design notes and original ERC/DRC findings remain available in `design_validation.md`, `design_decisions.md`, and `unresolved_requirements.md`.
+An earlier placement study is documented in `design_validation.md`, `design_decisions.md`, and `unresolved_requirements.md`. Its KiCad source files remain local and are not included in this public release. Those historical results do not describe the current working project.

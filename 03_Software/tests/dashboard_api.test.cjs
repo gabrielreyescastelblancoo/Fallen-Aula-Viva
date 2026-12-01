@@ -4,9 +4,9 @@ const fs = require("node:fs");
 const vm = require("node:vm");
 const path = require("node:path");
 
-const dashboardPath = path.join(__dirname, "../03_Software/AulaViva/Dashboard/script.js");
+const dashboardPath = path.join(__dirname, "../AulaViva/Dashboard/script.js");
 const source = fs.readFileSync(dashboardPath, "utf8");
-const firmwareRoot = path.join(__dirname, "../03_Software/AulaViva/Firmware/src");
+const firmwareRoot = path.join(__dirname, "../AulaViva/Firmware/src");
 const httpFirmware = fs.readFileSync(path.join(firmwareRoot, "AulaViva.cpp"), "utf8");
 const bleFirmware = fs.readFileSync(path.join(firmwareRoot, "BLECommunication.cpp"), "utf8");
 const start = source.indexOf("async function pollEnvironmentalApi() {");

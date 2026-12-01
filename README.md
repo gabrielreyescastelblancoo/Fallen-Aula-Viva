@@ -84,7 +84,7 @@ These tests cover parts of the software, not the physical sensors or the complet
 
 - `03_Software` — Firmware and dashboard.
 - `04_Hardware` — KiCad designs, models, and manufacturing files.
-- `tests` — Software tests.
+- `03_Software/tests` — Software tests.
 <img width="820" height="668" alt="Captura de pantalla 2026-11-30 000109" src="https://github.com/user-attachments/assets/2b6777ee-d9c5-4d19-984e-5a27071bc67d" />
 <img width="814" height="653" alt="Captura de pantalla 2026-11-30 000154" src="https://github.com/user-attachments/assets/39705371-57b3-441a-b639-cfe8dafb43af" />
 

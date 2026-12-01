@@ -1,6 +1,6 @@
 # Historical KiCad validation — initial PCB study
 
-This record applies to `AulaViva_Custom_PCB/` and the files checked on 2026-11-12. It does not describe the later `AulaViva_Custom_PCB_WORKING` project. The working project's retained manufacturing archive contains its 2026-11-22 CAD audit reports.
+This record documents the initial PCB study checked on 2026-11-12. Its KiCad source files are retained locally but are not included in this public release. The results do not describe the later `AulaViva_Custom_PCB_WORKING` project, whose manufacturing archive contains separate CAD reports dated 2026-11-22.
 
 Date: 2026-11-12
 Tool: KiCad 10.0.8, installed under `C:\Program Files\KiCad\10.0`
